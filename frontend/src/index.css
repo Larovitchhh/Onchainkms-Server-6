@@ -3,5 +3,5 @@
 @tailwind utilities;
 
 body {
-  @apply bg-neutralBg text-textMain font-sans;
+@apply bg-baseDark text-textPrimary font-sans;
 }

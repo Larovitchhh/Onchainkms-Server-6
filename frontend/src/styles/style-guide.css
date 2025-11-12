@@ -1,0 +1,170 @@
+/* =========================================================
+   🎨 OnchainKMS — Guía de Estilo Oficial
+   Estética Web3, deportiva, con acentos en azul neón.
+   ========================================================= */
+
+/* ---------- PALETA DE COLORES ---------- */
+:root {
+  --color-bg-primary: #1121826;
+  --color-bg-secondary: #1F2937;
+  --color-primary: #122463;
+  --color-secondary: #124263;
+  --color-accent: #3ECFCD;
+  --color-text-light: #FFFFFF;
+  --color-text-muted: #AAB3C5;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --transition: all 0.25s ease-in-out;
+
+  /* Sombras con glow */
+  --glow-accent: 0 0 12px rgba(62, 207, 205, 0.6);
+  --glow-primary: 0 0 20px rgba(18, 36, 99, 0.4);
+}
+
+/* ---------- BASE ---------- */
+body {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  background: var(--color-bg-primary);
+  color: var(--color-text-light);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Gradiente global de fondo */
+.background-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+}
+
+/* ---------- TIPOGRAFÍA ---------- */
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+p, span, label {
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+/* ---------- BOTONES ---------- */
+.button-primary {
+  background: var(--color-accent);
+  color: var(--color-text-light);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 12px 20px;
+  cursor: pointer;
+  box-shadow: var(--glow-accent);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.button-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(62, 207, 205, 0.8);
+}
+
+.button-secondary {
+  background: transparent;
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.button-secondary:hover {
+  background: rgba(62, 207, 205, 0.1);
+  box-shadow: var(--glow-accent);
+}
+
+/* ---------- INPUTS ---------- */
+input, textarea, select {
+  background: rgba(18, 36, 99, 0.5);
+  border: 1px solid var(--color-secondary);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-light);
+  padding: 10px 14px;
+  width: 100%;
+  outline: none;
+  transition: var(--transition);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 12px rgba(62, 207, 205, 0.4);
+}
+
+/* ---------- TARJETAS ---------- */
+.card {
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--glow-primary);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(62, 207, 205, 0.3);
+}
+
+/* ---------- CABECERA ---------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 36, 99, 0.3);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+header img.logo {
+  height: 60px;
+  filter: drop-shadow(0 0 15px rgba(62, 207, 205, 0.7));
+}
+
+/* ---------- ANIMACIONES ---------- */
+.glow {
+  animation: glowPulse 2.5s infinite alternate;
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 10px rgba(62, 207, 205, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(62, 207, 205, 0.8);
+  }
+}
+
+/* ---------- UTILIDADES ---------- */
+.text-accent {
+  color: var(--color-accent);
+}
+
+.bg-glow {
+  background: rgba(62, 207, 205, 0.15);
+  box-shadow: var(--glow-accent);
+}
+
+.rounded {
+  border-radius: var(--radius-lg);
+}
+body {
+  background: linear-gradient(135deg, #122463, #3ECFCD) !important;
+}
+html, body, #root {
+  background: linear-gradient(135deg, #122463, #3ECFCD) !important;
+  min-height: 100vh !important;
+}
+
+* {
+  color: white !important;
+  font-family: 'Poppins', sans-serif !important;
+}
